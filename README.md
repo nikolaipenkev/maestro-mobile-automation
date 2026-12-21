@@ -51,6 +51,8 @@ Android is the runnable demonstration. iOS flows would require an iOS fixture ap
 
 ## Verification status
 
-Static flow convention and resource ID validation: six YAML files passed. Android APK build and emulator execution have not yet been verified.
+**5/5 device scenarios passed** on the Android emulator (37 seconds). Static validation passed for all six YAML definitions: five standalone scenarios and one shared setup flow. The Android APK also built successfully.
+
+[![CI](https://github.com/nikolaipenkev/maestro-mobile-automation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikolaipenkev/maestro-mobile-automation/actions/workflows/ci.yml) · [Verified passing run](https://github.com/nikolaipenkev/maestro-mobile-automation/actions/runs/50858650265)
 
 This is an AI-assisted portfolio reference implementation using original synthetic demo data.
