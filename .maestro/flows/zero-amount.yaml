@@ -1,0 +1,14 @@
+appId: dev.portfolio.pocketledger
+name: "Reject zero amount"
+tags:
+  - regression
+---
+- runFlow: ../shared/reset.yaml
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/amount'
+- inputText: '0'
+- hideKeyboard
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/submit'
+- assertVisible: '^Enter a positive amount with up to two decimals\.$'
+- assertVisible: '^€100\.00$'

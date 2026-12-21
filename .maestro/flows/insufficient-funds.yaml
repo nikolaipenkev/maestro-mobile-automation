@@ -1,0 +1,14 @@
+appId: dev.portfolio.pocketledger
+name: "Insufficient funds preserve balance"
+tags:
+  - regression
+---
+- runFlow: ../shared/reset.yaml
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/amount'
+- inputText: '100.01'
+- hideKeyboard
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/submit'
+- assertVisible: '^Insufficient funds\.$'
+- assertVisible: '^€100\.00$'

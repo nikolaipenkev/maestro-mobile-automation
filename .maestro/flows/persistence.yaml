@@ -1,0 +1,16 @@
+appId: dev.portfolio.pocketledger
+name: "Balance persists after restart"
+tags:
+  - regression
+---
+- runFlow: ../shared/reset.yaml
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/amount'
+- inputText: '10'
+- hideKeyboard
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/submit'
+- assertVisible: '^€90\.00$'
+- stopApp
+- launchApp
+- assertVisible: '^€90\.00$'

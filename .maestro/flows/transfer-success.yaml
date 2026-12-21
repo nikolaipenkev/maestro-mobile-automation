@@ -1,0 +1,14 @@
+appId: dev.portfolio.pocketledger
+name: "Transfer updates balance"
+tags:
+  - smoke
+---
+- runFlow: ../shared/reset.yaml
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/amount'
+- inputText: '25.50'
+- hideKeyboard
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/submit'
+- assertVisible: '^Demo transfer accepted\.$'
+- assertVisible: '^€74\.50$'

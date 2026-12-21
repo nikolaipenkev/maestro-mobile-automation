@@ -1,0 +1,6 @@
+appId: dev.portfolio.pocketledger
+---
+- launchApp:
+    clearState: true
+- assertVisible: 'Your demo wallet'
+- assertVisible: '^€100\.00$'

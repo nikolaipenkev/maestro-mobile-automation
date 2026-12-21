@@ -1,0 +1,6 @@
+<resources>
+  <item name="amount" type="id"/>
+  <item name="submit" type="id"/>
+  <item name="balance" type="id"/>
+  <item name="message" type="id"/>
+</resources>

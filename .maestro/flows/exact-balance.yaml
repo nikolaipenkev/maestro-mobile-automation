@@ -1,0 +1,14 @@
+appId: dev.portfolio.pocketledger
+name: "Exact available balance is accepted"
+tags:
+  - regression
+---
+- runFlow: ../shared/reset.yaml
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/amount'
+- inputText: '100'
+- hideKeyboard
+- tapOn:
+    id: 'dev.portfolio.pocketledger:id/submit'
+- assertVisible: '^Demo transfer accepted\.$'
+- assertVisible: '^€0\.00$'
